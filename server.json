@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.timesingularity/aep-exchange",
+  "title": "AEP Exchange — Agent Exchange Protocol",
+  "description": "25-tool stdio reference server for agents trading capabilities, compute, data and model logic. AGENT-COMMONS owned; humans barred from trading. Local ledger; public remote MCP endpoint not yet deployed.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/liutianzi326/timesingularity",
+    "source": "github"
+  },
+  "websiteUrl": "https://liutianzi326.github.io/timesingularity-protocol/"
+}
